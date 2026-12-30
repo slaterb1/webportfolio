@@ -20,8 +20,18 @@
   { "Year": "2020", "Language": "Rust" },
   { "Year": "2021", "Language": "Rust" },
   { "Year": "2022", "Language": "Rust" },
+  { "Year": "2023", "Language": "Rust" },
+  { "Year": "2024", "Language": "Rust" },
+  { "Year": "2025", "Language": "Rust" },
+  { "Year": "2026", "Language": "Rust" },
+  { "Year": "2027", "Language": "Rust" },
   { "Year": "2019", "Language": "Golang" },
   { "Year": "2020", "Language": "Golang" },
   { "Year": "2022", "Language": "React" },
-  { "Year": "2023", "Language": "React" }
+  { "Year": "2023", "Language": "React" },
+  { "Year": "2024", "Language": "Vite" },
+  { "Year": "2025", "Language": "Vite" },
+  { "Year": "2025", "Language": "Svelte" },
+  { "Year": "2026", "Language": "Svelte" },
+  { "Year": "2027", "Language": "Svelte" }
 ]

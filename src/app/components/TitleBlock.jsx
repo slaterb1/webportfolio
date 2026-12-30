@@ -2,10 +2,10 @@
 
 import Image from 'next/image'
 // import profilePic from './public/minimized_side_profile.jpg'
-import profilePic from './public/Benjamin_Slater_Profile.png'
+import profilePic from './public/cropped_avatar.jpg'
 import emailLogo from './public/email-logo.png';
 import personLogo from './public/person-logo.png';
-import githubLogo from './public/github-mark.png';
+import codebergLogo from './public/codeberg-logo2.png';
 import curseforgeLogo from './public/curseforge-logo.png';
 
 export default function TitleBlock() {
@@ -20,7 +20,7 @@ export default function TitleBlock() {
           />
         </div>
         <div className="name-block">
-          <h className="profile-name">BENJAMIN SLATER</h>
+          <h className="profile-name">SKYYE BERNADETTE</h>
         </div>
       </div>
       <div className="profile-socials">
@@ -30,21 +30,21 @@ export default function TitleBlock() {
           src={emailLogo}
           alt="email-img"
           height={16}
-        />: benjamin.ed.slater@gmail.com</p>
+        />: skyye.bernadette@proton.me</p>
         <p>
         <Image
           className="profile-logo-img"
           src={personLogo}
           alt="person-img"
           height={16}
-        />: (they/them)</p>
+        />: (she/her)</p>
         <p>
         <Image
           className="profile-logo-img"
-          src={githubLogo}
-          alt="github-img"
+          src={codebergLogo}
+          alt="codeberg-img"
           height={16}
-        />: <a href="https://github.com/slaterb1" target="_blank">slaterb1</a></p>
+        />: <a href="https://codeberg.org/clearskyye" target="_blank">clearskyye</a></p>
         <p>
         <Image
           id="curseforge-logo"
@@ -52,7 +52,7 @@ export default function TitleBlock() {
           src={curseforgeLogo}
           alt="curseforge-img"
           width={16}
-        />: <a href="https://legacy.curseforge.com/members/UmamiKin/projects" target="_blank">UmamiKin</a></p>
+        />: <a href="https://legacy.curseforge.com/members/UmamiKin/projects" target="_blank">ClearSkyye</a></p>
       </div>
     </div>
   );
