@@ -4,7 +4,7 @@ import IntroBlock from "../components/IntroBlock.jsx";
 import ExperiencePlotFigure from "../components/ExperiencePlot.jsx";
 import ProjectShowcase from "../components/ProjectShowcase.jsx";
 
-export default function Benjamin() {
+export default function Skyye() {
   return (
     <div>
       <TitleBlock />
